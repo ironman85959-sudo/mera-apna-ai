@@ -1,7 +1,7 @@
 """Chhota character-level neural network (sirf numpy)."""
 import numpy as np
 
-CTX, EMB, HID = 16, 16, 128
+CTX, EMB, HID = 32, 24, 384
 
 def init(vocab, seed=1):
     r = np.random.default_rng(seed)

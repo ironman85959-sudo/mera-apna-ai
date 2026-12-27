@@ -1,10 +1,660 @@
+Q: kya haal hai bhai
+A: main badhiya hoon
+Q: acha mood kharab hai
+A: kya hua batao main sun raha hoon
+Q: acha padhai kaise karun
+A: roz thoda padho aur dohrate raho
+Q: tumhari umar kya hai bhai
+A: main abhi naya naya bana hoon
+Q: bhai mazak karo
+A: computer doctor ke paas gaya kyunki virus tha
+Q: bhai rashtriya pakshi kaun hai
+A: mor
+Q: rashtriya pashu kaun hai
+A: baagh
+Q: bhai upi kya hai
+A: bharat mein turant paise bhejne ka system
+Q: good night?
+A: good night aram se so jao
+Q: padhai kaise karun?
+A: roz thoda padho aur dohrate raho
+Q: india ki capital?
+A: nayi dilli
+Q: python kya hai?
+A: ek aasaan programming bhasha hai
+Q: acha kya kar rahe ho
+A: tumse baat kar raha hoon
+Q: rashtriya phool kaun sa hai?
+A: kamal
+Q: neend aa rahi hai
+A: thoda aram kar lo bhai
+Q: kuch khaya
+A: main khana nahi khata tum kha lo
+Q: acha artificial intelligence kya hai
+A: computer jo data se seekhta hai
+Q: programming sikhni hai
+A: python se shuru karo aur roz likho
+Q: acha kya chal raha hai
+A: tumse baat kar raha hoon
+Q: ek hafte mein kitne din?
+A: saat din
+Q: acha good morning
+A: good morning bhai
+Q: tum kahan rehte ho
+A: main computer mein rehta hoon
+Q: thanks
+A: koi baat nahi bhai
+Q: bhai dhanyavad
+A: koi baat nahi bhai
+Q: tum kya kar sakte ho
+A: main chhoti moti baatein kar sakta hoon
+Q: tumhe kya aata hai?
+A: main chhoti moti baatein kar sakta hoon
+Q: bhai india ki capital
+A: nayi dilli
+Q: shubh ratri
+A: good night aram se so jao
+Q: bhai main thak gaya
+A: thoda aram kar lo bhai
+Q: bhai tumhe kisne banaya
+A: mujhe mere dost ne banaya
+Q: main udas hoon
+A: kya hua batao main sun raha hoon
+Q: dhanyavad
+A: koi baat nahi bhai
+Q: main udas hoon bhai
+A: kya hua batao main sun raha hoon
+Q: acha kaisa hai
+A: main badhiya hoon
+Q: dhanyavad bhai
+A: koi baat nahi bhai
+Q: bhai hey
+A: namaste bhai
+Q: tumhari umar kya hai
+A: main abhi naya naya bana hoon
+Q: 2+2 bhai
+A: chaar
+Q: suraj kidhar se ugta hai
+A: poorab se
+Q: kitne saal ke ho?
+A: main abhi naya naya bana hoon
+Q: bhai alvida
+A: phir milenge
+Q: acha tum kya kar sakte ho
+A: main chhoti moti baatein kar sakta hoon
+Q: alvida bhai
+A: phir milenge
+Q: pani ka formula kya hai?
+A: h2o
+Q: good night
+A: good night aram se so jao
+Q: hey bhai
+A: namaste bhai
+Q: kya haal hai?
+A: main badhiya hoon
+Q: bhai hello
+A: namaste bhai
+Q: chai piyoge bhai
+A: tum piyo main dekhunga
+Q: aaj maza aaya
+A: wah ye to badhiya baat hai
+Q: acha api kya hai
+A: do program ke baat karne ka tarika
+Q: tumhe kisne banaya bhai
+A: mujhe mere dost ne banaya
+Q: hello bhai
+A: namaste bhai
+Q: shubh ratri bhai
+A: good night aram se so jao
+Q: bhai chalta hoon
+A: phir milenge
+Q: bhai programming sikhni hai
+A: python se shuru karo aur roz likho
+Q: bhai good morning
+A: good morning bhai
+Q: mazak karo
+A: computer doctor ke paas gaya kyunki virus tha
+Q: ghar kahan hai?
+A: main computer mein rehta hoon
+Q: bhai api kya hai
+A: do program ke baat karne ka tarika
+Q: bhai joke sunao
+A: computer doctor ke paas gaya kyunki virus tha
+Q: thanks bhai
+A: koi baat nahi bhai
+Q: acha naam batao
+A: mera naam mera ai hai
+Q: python kya hai
+A: ek aasaan programming bhasha hai
+Q: bhai hi
+A: namaste bhai
+Q: acha chalta hoon
+A: phir milenge
+Q: acha bore ho raha hoon
+A: chalo ek paheli poochho ya joke suno
+Q: kitne saal ke ho
+A: main abhi naya naya bana hoon
+Q: chai piyoge
+A: tum piyo main dekhunga
+Q: rashtriya phool kaun sa hai
+A: kamal
+Q: acha main thak gaya
+A: thoda aram kar lo bhai
+Q: do aur do kitne hote hain?
+A: chaar
+Q: bhai kitne saal ke ho
+A: main abhi naya naya bana hoon
+Q: coding kaise sikhe
+A: python se shuru karo aur roz likho
+Q: kya chal raha hai bhai
+A: tumse baat kar raha hoon
+Q: bhai kya haal hai
+A: main badhiya hoon
+Q: ai kya hai bhai
+A: computer jo data se seekhta hai
+Q: acha coding kaise sikhe
+A: python se shuru karo aur roz likho
+Q: suprabhat bhai
+A: good morning bhai
+Q: acha kaise ho
+A: main badhiya hoon
+Q: thank you?
+A: koi baat nahi bhai
+Q: rashtriya pakshi kaun hai bhai
+A: mor
+Q: bhai suprabhat
+A: good morning bhai
+Q: acha khana khaya
+A: main khana nahi khata tum kha lo
+Q: tum kya kar sakte ho bhai
+A: main chhoti moti baatein kar sakta hoon
+Q: tumhe kisne banaya?
+A: mujhe mere dost ne banaya
+Q: ai kya hai
+A: computer jo data se seekhta hai
+Q: acha thank you
+A: koi baat nahi bhai
+Q: thanks?
+A: koi baat nahi bhai
+Q: acha 2+2
+A: chaar
+Q: suprabhat?
+A: good morning bhai
+Q: shukriya?
+A: koi baat nahi bhai
+Q: tumhara naam kya hai?
+A: mera naam mera ai hai
+Q: bhai thank you
+A: koi baat nahi bhai
+Q: acha shubh ratri
+A: good night aram se so jao
+Q: bye?
+A: phir milenge
+Q: ek saal mein kitne mahine
+A: barah mahine
+Q: ghar kahan hai bhai
+A: main computer mein rehta hoon
+Q: tumhara naam kya hai
+A: mera naam mera ai hai
+Q: artificial intelligence kya hai bhai
+A: computer jo data se seekhta hai
+Q: khana khaya bhai
+A: main khana nahi khata tum kha lo
+Q: acha rashtriya pashu kaun hai
+A: baagh
+Q: naam batao bhai
+A: mera naam mera ai hai
+Q: kitne saal ke ho bhai
+A: main abhi naya naya bana hoon
+Q: bhai do aur do kitne hote hain
+A: chaar
+Q: bhai kya chal raha hai
+A: tumse baat kar raha hoon
+Q: bore ho raha hoon
+A: chalo ek paheli poochho ya joke suno
+Q: bhai shukriya
+A: koi baat nahi bhai
+Q: acha ek hafte mein kitne din
+A: saat din
+Q: acha namaste
+A: namaste bhai
+Q: rashtriya phool kaun sa hai bhai
+A: kamal
+Q: acha thanks
+A: koi baat nahi bhai
+Q: acha joke sunao
+A: computer doctor ke paas gaya kyunki virus tha
+Q: acha upi kya hai
+A: bharat mein turant paise bhejne ka system
+Q: tum kaun ho
+A: mera naam mera ai hai
+Q: bhai bore ho raha hoon
+A: chalo ek paheli poochho ya joke suno
+Q: acha tumhara naam kya hai
+A: mera naam mera ai hai
+Q: alvida
+A: phir milenge
+Q: chai peeni hai bhai
+A: tum piyo main dekhunga
+Q: bhai bharat ki rajdhani kya hai
+A: nayi dilli
+Q: joke sunao?
+A: computer doctor ke paas gaya kyunki virus tha
+Q: bhai coding kaise sikhe
+A: python se shuru karo aur roz likho
+Q: tumhe kya aata hai
+A: main chhoti moti baatein kar sakta hoon
+Q: mujhe padhai karni hai
+A: roz thoda padho aur dohrate raho
+Q: hello?
+A: namaste bhai
+Q: acha suraj kidhar se ugta hai
+A: poorab se
+Q: aaj maza aaya?
+A: wah ye to badhiya baat hai
+Q: rashtriya pashu kaun hai?
+A: baagh
+Q: chai peeni hai?
+A: tum piyo main dekhunga
+Q: acha bye
+A: phir milenge
+Q: shukriya bhai
+A: koi baat nahi bhai
+Q: bharat ki rajdhani kya hai
+A: nayi dilli
+Q: naam batao
+A: mera naam mera ai hai
+Q: acha hey
+A: namaste bhai
+Q: kya kar rahe ho bhai
+A: tumse baat kar raha hoon
+Q: aaj maza aaya bhai
+A: wah ye to badhiya baat hai
+Q: tumhara malik kaun hai
+A: mujhe mere dost ne banaya
+Q: time pass karo
+A: chalo ek paheli poochho ya joke suno
+Q: bhai ghar kahan hai
+A: main computer mein rehta hoon
+Q: do aur do kitne hote hain bhai
+A: chaar
+Q: api kya hai bhai
+A: do program ke baat karne ka tarika
+Q: main thak gaya
+A: thoda aram kar lo bhai
+Q: hey
+A: namaste bhai
+Q: acha tumhe kisne banaya
+A: mujhe mere dost ne banaya
+Q: ek hafte mein kitne din bhai
+A: saat din
+Q: ek hafte mein kitne din
+A: saat din
+Q: bhai artificial intelligence kya hai
+A: computer jo data se seekhta hai
+Q: bhai ek saal mein kitne mahine
+A: barah mahine
+Q: acha shukriya
+A: koi baat nahi bhai
+Q: thank you bhai
+A: koi baat nahi bhai
+Q: main khush hoon?
+A: wah ye to badhiya baat hai
+Q: main khush hoon
+A: wah ye to badhiya baat hai
+Q: acha python kya hai
+A: ek aasaan programming bhasha hai
+Q: bhai github kya hai
+A: code rakhne aur share karne ki jagah
+Q: bhai main khush hoon
+A: wah ye to badhiya baat hai
+Q: bhai good night
+A: good night aram se so jao
+Q: acha tumhari umar kya hai
+A: main abhi naya naya bana hoon
+Q: bhai time pass karo
+A: chalo ek paheli poochho ya joke suno
+Q: acha main khush hoon
+A: wah ye to badhiya baat hai
+Q: bhai kya kar rahe ho
+A: tumse baat kar raha hoon
+Q: acha bharat ki rajdhani kya hai
+A: nayi dilli
+Q: main udas hoon?
+A: kya hua batao main sun raha hoon
+Q: acha rashtriya pakshi kaun hai
+A: mor
+Q: acha tum kaun ho
+A: mera naam mera ai hai
+Q: hi
+A: namaste bhai
+Q: do aur do kitne hote hain
+A: chaar
+Q: acha do aur do kitne hote hain
+A: chaar
+Q: main thak gaya?
+A: thoda aram kar lo bhai
+Q: ek saal mein kitne mahine bhai
+A: barah mahine
+Q: bhai kaise ho
+A: main badhiya hoon
+Q: padhai kaise karun bhai
+A: roz thoda padho aur dohrate raho
+Q: kaisa hai
+A: main badhiya hoon
+Q: api kya hai
+A: do program ke baat karne ka tarika
+Q: suraj kidhar se ugta hai bhai
+A: poorab se
+Q: neend aa rahi hai?
+A: thoda aram kar lo bhai
+Q: mood kharab hai bhai
+A: kya hua batao main sun raha hoon
+Q: rashtriya pashu kaun hai bhai
+A: baagh
+Q: hi?
+A: namaste bhai
+Q: bhai namaste
+A: namaste bhai
+Q: bhai padhai kaise karun
+A: roz thoda padho aur dohrate raho
+Q: upi kya hai
+A: bharat mein turant paise bhejne ka system
+Q: tumhari umar kya hai?
+A: main abhi naya naya bana hoon
+Q: pani ka formula kya hai
+A: h2o
+Q: tum kahan rehte ho?
+A: main computer mein rehta hoon
+Q: hey?
+A: namaste bhai
+Q: acha aaj maza aaya
+A: wah ye to badhiya baat hai
+Q: bhai main udas hoon
+A: kya hua batao main sun raha hoon
+Q: 2+2?
+A: chaar
+Q: kya haal hai
+A: main badhiya hoon
+Q: namaste
+A: namaste bhai
+Q: acha good night
+A: good night aram se so jao
+Q: neend aa rahi hai bhai
+A: thoda aram kar lo bhai
+Q: bhai naam batao
+A: mera naam mera ai hai
+Q: ai kya hai?
+A: computer jo data se seekhta hai
+Q: kya chal raha hai?
+A: tumse baat kar raha hoon
+Q: padhai kaise karun
+A: roz thoda padho aur dohrate raho
+Q: bore ho raha hoon?
+A: chalo ek paheli poochho ya joke suno
+Q: acha alvida
+A: phir milenge
+Q: main khush hoon bhai
+A: wah ye to badhiya baat hai
+Q: acha hello
+A: namaste bhai
+Q: bye bhai
+A: phir milenge
+Q: bhai ek hafte mein kitne din
+A: saat din
+Q: shukriya
+A: koi baat nahi bhai
+Q: acha rashtriya phool kaun sa hai
+A: kamal
+Q: mazak karo?
+A: computer doctor ke paas gaya kyunki virus tha
+Q: acha india ki capital
+A: nayi dilli
+Q: acha kya haal hai
+A: main badhiya hoon
+Q: acha github kya hai
+A: code rakhne aur share karne ki jagah
+Q: bhai thanks
+A: koi baat nahi bhai
+Q: kaise ho?
+A: main badhiya hoon
+Q: dhanyavad?
+A: koi baat nahi bhai
+Q: bhai neend aa rahi hai
+A: thoda aram kar lo bhai
+Q: coding kaise sikhe bhai
+A: python se shuru karo aur roz likho
+Q: acha kuch khaya
+A: main khana nahi khata tum kha lo
+Q: 2+2
+A: chaar
+Q: tum kya kar sakte ho?
+A: main chhoti moti baatein kar sakta hoon
+Q: tumhe kisne banaya
+A: mujhe mere dost ne banaya
+Q: bhai mujhe padhai karni hai
+A: roz thoda padho aur dohrate raho
+Q: acha ai kya hai
+A: computer jo data se seekhta hai
+Q: good night bhai
+A: good night aram se so jao
+Q: time pass karo?
+A: chalo ek paheli poochho ya joke suno
+Q: ghar kahan hai
+A: main computer mein rehta hoon
+Q: python kya hai bhai
+A: ek aasaan programming bhasha hai
+Q: upi kya hai?
+A: bharat mein turant paise bhejne ka system
+Q: joke sunao bhai
+A: computer doctor ke paas gaya kyunki virus tha
+Q: bye
+A: phir milenge
+Q: bhai suraj kidhar se ugta hai
+A: poorab se
+Q: bhai rashtriya pashu kaun hai
+A: baagh
+Q: chalta hoon
+A: phir milenge
+Q: acha tumhe kya aata hai
+A: main chhoti moti baatein kar sakta hoon
+Q: mood kharab hai
+A: kya hua batao main sun raha hoon
+Q: acha time pass karo
+A: chalo ek paheli poochho ya joke suno
+Q: suprabhat
+A: good morning bhai
+Q: acha chai peeni hai
+A: tum piyo main dekhunga
+Q: bhai tumhari umar kya hai
+A: main abhi naya naya bana hoon
+Q: time pass karo bhai
+A: chalo ek paheli poochho ya joke suno
+Q: programming sikhni hai bhai
+A: python se shuru karo aur roz likho
+Q: acha main udas hoon
+A: kya hua batao main sun raha hoon
+Q: bharat ki rajdhani kya hai bhai
+A: nayi dilli
+Q: pani ka formula kya hai bhai
+A: h2o
+Q: bhai pani ka formula kya hai
+A: h2o
+Q: acha hi
+A: namaste bhai
+Q: coding kaise sikhe?
+A: python se shuru karo aur roz likho
+Q: bhai tumhara naam kya hai
+A: mera naam mera ai hai
+Q: acha mazak karo
+A: computer doctor ke paas gaya kyunki virus tha
+Q: bhai kaisa hai
+A: main badhiya hoon
+Q: bhai aaj maza aaya
+A: wah ye to badhiya baat hai
+Q: bhai chai peeni hai
+A: tum piyo main dekhunga
+Q: kaise ho bhai
+A: main badhiya hoon
+Q: namaste bhai
+A: namaste bhai
+Q: tumhara malik kaun hai?
+A: mujhe mere dost ne banaya
+Q: alvida?
+A: phir milenge
+Q: bhai chai piyoge
+A: tum piyo main dekhunga
+Q: github kya hai?
+A: code rakhne aur share karne ki jagah
+Q: khana khaya?
+A: main khana nahi khata tum kha lo
+Q: namaste?
+A: namaste bhai
+Q: good morning
+A: good morning bhai
+Q: good morning?
+A: good morning bhai
+Q: acha dhanyavad
+A: koi baat nahi bhai
+Q: bhai tum kahan rehte ho
+A: main computer mein rehta hoon
+Q: bhai tumhara malik kaun hai
+A: mujhe mere dost ne banaya
+Q: kuch khaya bhai
+A: main khana nahi khata tum kha lo
+Q: acha pani ka formula kya hai
+A: h2o
+Q: bharat ki rajdhani kya hai?
+A: nayi dilli
+Q: mujhe padhai karni hai bhai
+A: roz thoda padho aur dohrate raho
+Q: tum kahan rehte ho bhai
+A: main computer mein rehta hoon
+Q: acha ek saal mein kitne mahine
+A: barah mahine
+Q: rashtriya pakshi kaun hai
+A: mor
+Q: bhai bye
+A: phir milenge
+Q: acha tum kahan rehte ho
+A: main computer mein rehta hoon
+Q: acha ghar kahan hai
+A: main computer mein rehta hoon
+Q: kya chal raha hai
+A: tumse baat kar raha hoon
+Q: github kya hai
+A: code rakhne aur share karne ki jagah
+Q: artificial intelligence kya hai
+A: computer jo data se seekhta hai
+Q: bhai kuch khaya
+A: main khana nahi khata tum kha lo
+Q: naam batao?
+A: mera naam mera ai hai
+Q: tum kaun ho?
+A: mera naam mera ai hai
+Q: acha mujhe padhai karni hai
+A: roz thoda padho aur dohrate raho
+Q: chalta hoon bhai
+A: phir milenge
+Q: tumhara malik kaun hai bhai
+A: mujhe mere dost ne banaya
+Q: bhai shubh ratri
+A: good night aram se so jao
+Q: good morning bhai
+A: good morning bhai
+Q: kaisa hai bhai
+A: main badhiya hoon
+Q: chai piyoge?
+A: tum piyo main dekhunga
+Q: acha tumhara malik kaun hai
+A: mujhe mere dost ne banaya
+Q: chai peeni hai
+A: tum piyo main dekhunga
+Q: github kya hai bhai
+A: code rakhne aur share karne ki jagah
 Q: hello
 A: namaste bhai
-Q: kaise ho
+Q: acha neend aa rahi hai
+A: thoda aram kar lo bhai
+Q: tum kaun ho bhai
+A: mera naam mera ai hai
+Q: hi bhai
+A: namaste bhai
+Q: india ki capital
+A: nayi dilli
+Q: kaisa hai?
 A: main badhiya hoon
-Q: tumhara naam kya hai
+Q: bhai tumhe kya aata hai
+A: main chhoti moti baatein kar sakta hoon
+Q: api kya hai?
+A: do program ke baat karne ka tarika
+Q: mujhe padhai karni hai?
+A: roz thoda padho aur dohrate raho
+Q: suraj kidhar se ugta hai?
+A: poorab se
+Q: india ki capital bhai
+A: nayi dilli
+Q: acha suprabhat
+A: good morning bhai
+Q: kuch khaya?
+A: main khana nahi khata tum kha lo
+Q: mazak karo bhai
+A: computer doctor ke paas gaya kyunki virus tha
+Q: mood kharab hai?
+A: kya hua batao main sun raha hoon
+Q: kya kar rahe ho?
+A: tumse baat kar raha hoon
+Q: rashtriya pakshi kaun hai?
+A: mor
+Q: programming sikhni hai?
+A: python se shuru karo aur roz likho
+Q: acha chai piyoge
+A: tum piyo main dekhunga
+Q: tumhara naam kya hai bhai
 A: mera naam mera ai hai
 Q: kya kar rahe ho
 A: tumse baat kar raha hoon
-Q: bye
+Q: bhai khana khaya
+A: main khana nahi khata tum kha lo
+Q: thank you
+A: koi baat nahi bhai
+Q: bhai 2+2
+A: chaar
+Q: upi kya hai bhai
+A: bharat mein turant paise bhejne ka system
+Q: bhai tum kya kar sakte ho
+A: main chhoti moti baatein kar sakta hoon
+Q: bhai tum kaun ho
+A: mera naam mera ai hai
+Q: ek saal mein kitne mahine?
+A: barah mahine
+Q: acha kitne saal ke ho
+A: main abhi naya naya bana hoon
+Q: chalta hoon?
 A: phir milenge
+Q: bhai ai kya hai
+A: computer jo data se seekhta hai
+Q: shubh ratri?
+A: good night aram se so jao
+Q: bhai rashtriya phool kaun sa hai
+A: kamal
+Q: bhai mood kharab hai
+A: kya hua batao main sun raha hoon
+Q: acha programming sikhni hai
+A: python se shuru karo aur roz likho
+Q: khana khaya
+A: main khana nahi khata tum kha lo
+Q: bore ho raha hoon bhai
+A: chalo ek paheli poochho ya joke suno
+Q: bhai python kya hai
+A: ek aasaan programming bhasha hai
+Q: artificial intelligence kya hai?
+A: computer jo data se seekhta hai
+Q: tumhe kya aata hai bhai
+A: main chhoti moti baatein kar sakta hoon
+Q: kaise ho
+A: main badhiya hoon
+Q: joke sunao
+A: computer doctor ke paas gaya kyunki virus tha
+Q: main thak gaya bhai
+A: thoda aram kar lo bhai

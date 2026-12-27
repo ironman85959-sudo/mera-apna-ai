@@ -2,7 +2,8 @@
 Chhota seekhne wala AI. Sirf data.txt ki baatein jaanta hai.
 
     pip install numpy
+    python make_data.py
     python train.py
     python chat.py
 
-Naya sikhane ke liye data.txt mein Q:/A: jodo aur dobara train karo.
+Naya sikhane ke liye make_data.py mein line jodo, phir dono command chalao.
