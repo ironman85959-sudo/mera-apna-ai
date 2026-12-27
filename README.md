@@ -18,3 +18,9 @@ PC par (free): Ollama install karo, phir
 
 Cloud model: AI_URL, AI_MODEL, AI_KEY environment variables set karo
 (koi bhi OpenAI-compatible API). Key kabhi code ya repo mein mat likho.
+
+## Brain
+brain/ mein niyam, yaaddasht aur Modelfile hai.
+
+    ollama create mera-ai -f brain/Modelfile
+    AI_MODEL=mera-ai python agent.py
