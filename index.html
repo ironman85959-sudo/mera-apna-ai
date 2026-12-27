@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mera AI</title>
+<style>body{font:16px system-ui;max-width:640px;margin:auto;padding:12px;color-scheme:light dark}
+#log div{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0}textarea{width:100%;box-sizing:border-box}button{padding:10px 16px}</style>
+<h2>Mera AI</h2>
+<p id="st">Pehli baar lagbhag 1 GB+ download hoga. Wi-Fi use karein.</p>
+<button id="load">AI chalu karo</button>
+<div id="log"></div>
+<textarea id="in" rows="3" placeholder="Sawaal likho"></textarea>
+<button id="send" disabled>Bhejo</button>
+<script type="module">
+import {CreateMLCEngine} from "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.86/+esm";
+const $=id=>document.getElementById(id);
+const history=[{role:"system",content:"Tumhara naam Mera AI hai. Hinglish mein chhota aur saaf jawab do. Python, HTML, JavaScript mein madad karo."}];
+let engine;
+function add(t){const d=document.createElement("div");d.textContent=t;$("log").append(d);return d}
+$("load").onclick=async()=>{
+  $("load").disabled=true;
+  try{
+    const a=await navigator.gpu?.requestAdapter();
+    if(!a) throw new Error("Is browser/phone mein WebGPU nahi hai. Naya Chrome try karein.");
+    const q=a.features.has("shader-f16")?"f16":"f32";
+    engine=await CreateMLCEngine(`Qwen2.5-Coder-1.5B-Instruct-q4${q}_1-MLC`,{initProgressCallback:p=>$("st").textContent=p.text});
+    $("st").textContent="Taiyar!";$("send").disabled=false;
+  }catch(e){$("st").textContent="Error: "+e.message;$("load").disabled=false}
+};
+$("send").onclick=async()=>{
+  const t=$("in").value.trim();if(!t)return;
+  $("in").value="";$("send").disabled=true;add("Tum: "+t);
+  history.push({role:"user",content:t});
+  const d=add("AI: ");let out="";
+  try{
+    for await(const c of await engine.chat.completions.create({messages:history,stream:true,max_tokens:800})){
+      out+=c.choices[0]?.delta?.content||"";d.textContent="AI: "+out}
+    history.push({role:"assistant",content:out});
+  }catch(e){history.pop();d.textContent="Error: "+e.message}
+  $("send").disabled=false;
+};
+</script>

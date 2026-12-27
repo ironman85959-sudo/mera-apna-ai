@@ -24,3 +24,6 @@ brain/ mein niyam, yaaddasht aur Modelfile hai.
 
     ollama create mera-ai -f brain/Modelfile
     AI_MODEL=mera-ai python agent.py
+
+## Phone wala AI (index.html)
+Browser mein chalta hai, API key nahi chahiye. GitHub Pages se kholo.
