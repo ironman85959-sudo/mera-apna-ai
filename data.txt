@@ -1,0 +1,10 @@
+Q: hello
+A: namaste bhai
+Q: kaise ho
+A: main badhiya hoon
+Q: tumhara naam kya hai
+A: mera naam mera ai hai
+Q: kya kar rahe ho
+A: tumse baat kar raha hoon
+Q: bye
+A: phir milenge
