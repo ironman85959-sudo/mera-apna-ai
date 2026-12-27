@@ -1,39 +1,29 @@
 <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mera AI</title>
+<title>Mera AI Lite</title>
 <style>body{font:16px system-ui;max-width:640px;margin:auto;padding:12px;color-scheme:light dark}
 #log div{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0}textarea{width:100%;box-sizing:border-box}button{padding:10px 16px}</style>
-<h2>Mera AI</h2>
-<p id="st">Pehli baar lagbhag 1 GB+ download hoga. Wi-Fi use karein.</p>
+<h2>Mera AI Lite</h2>
+<p id="st">Chhota model, English mein behtar. Pehli baar Wi-Fi use karein.</p>
 <button id="load">AI chalu karo</button>
 <div id="log"></div>
-<textarea id="in" rows="3" placeholder="Sawaal likho"></textarea>
+<textarea id="in" rows="3" placeholder="Ask in English"></textarea>
 <button id="send" disabled>Bhejo</button>
-<script type="module">
-import {CreateMLCEngine} from "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.86/+esm";
+<script>
 const $=id=>document.getElementById(id);
-const history=[{role:"system",content:"Tumhara naam Mera AI hai. Hinglish mein chhota aur saaf jawab do. Python, HTML, JavaScript mein madad karo."}];
-let engine;
+const w=new Worker("worker.js",{type:"module"});
+let out;
 function add(t){const d=document.createElement("div");d.textContent=t;$("log").append(d);return d}
-$("load").onclick=async()=>{
-  $("load").disabled=true;
-  try{
-    const a=await navigator.gpu?.requestAdapter();
-    if(!a) throw new Error("Is browser/phone mein WebGPU nahi hai. Naya Chrome try karein.");
-    const q=a.features.has("shader-f16")?"f16":"f32";
-    engine=await CreateMLCEngine(`Qwen2.5-Coder-1.5B-Instruct-q4${q}_1-MLC`,{initProgressCallback:p=>$("st").textContent=p.text});
-    $("st").textContent="Taiyar!";$("send").disabled=false;
-  }catch(e){$("st").textContent="Error: "+e.message;$("load").disabled=false}
+w.onmessage=({data})=>{
+  if(data.type==="status")$("st").textContent=data.text;
+  if(data.type==="ready"){$("st").textContent="Taiyar!";$("send").disabled=false}
+  if(data.type==="token")out.textContent+=data.text;
+  if(data.type==="done")$("send").disabled=false;
+  if(data.type==="error"){$("st").textContent="Error: "+data.text;$("load").disabled=false}
 };
-$("send").onclick=async()=>{
+w.onerror=()=>{$("st").textContent="Worker load nahi hua. Chrome update karein.";$("load").disabled=false};
+$("load").onclick=()=>{$("load").disabled=true;w.postMessage({type:"load"})};
+$("send").onclick=()=>{
   const t=$("in").value.trim();if(!t)return;
-  $("in").value="";$("send").disabled=true;add("Tum: "+t);
-  history.push({role:"user",content:t});
-  const d=add("AI: ");let out="";
-  try{
-    for await(const c of await engine.chat.completions.create({messages:history,stream:true,max_tokens:800})){
-      out+=c.choices[0]?.delta?.content||"";d.textContent="AI: "+out}
-    history.push({role:"assistant",content:out});
-  }catch(e){history.pop();d.textContent="Error: "+e.message}
-  $("send").disabled=false;
+  $("in").value="";$("send").disabled=true;add("Tum: "+t);out=add("AI: ");w.postMessage({type:"ask",text:t});
 };
 </script>
